@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="CodingPractice-01\CodingPractice-01.csproj" />
+  <Project Path="CodingPractice-02\CodingPractice-02.csproj" />
+  <Project Path="CodingPractice-03\CodingPractice-03.csproj" />
+  <Project Path="CodingPractice-04\CodingPractice-04.csproj" />
+  <Project Path="CodingPractice-05\CodingPractice-05.csproj" />
+  <Project Path="BankAccount\BankAccount.csproj" />
+  <Project Path="GameCharacter\GameCharacter.csproj" />
+  <Project Path="ShapeDrawer\ShapeDrawer.csproj" />
+</Solution>
